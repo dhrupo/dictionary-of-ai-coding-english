@@ -1,0 +1,33 @@
+name: 🐞 Found a mistake
+description: Spotted wrong info, a broken link, a typo, or a translation problem? Let us know.
+title: "[Mistake]: "
+labels: ["mistake"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for catching it! 🙏 The details below will help us fix the mistake.
+  - type: input
+    id: location
+    attributes:
+      label: Which file/section?
+      description: Where you found the mistake — the file name or the section heading.
+      placeholder: "e.g.: dictionary/04-failure-modes.md → Hallucination"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: Tell us exactly what seems wrong, in a little detail.
+      placeholder: "e.g.: the link doesn't work / there's a typo / the info isn't correct..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it be?
+      description: In your view, what would be better — share a suggestion if you have one.
+      placeholder: "e.g.: it should actually say..."
+    validations:
+      required: false

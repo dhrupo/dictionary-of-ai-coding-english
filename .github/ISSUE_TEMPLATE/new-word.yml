@@ -1,0 +1,33 @@
+name: 🆕 Suggest a new word
+description: Know an AI coding term that isn't in this dictionary yet? Request that we add it.
+title: "[New word]: "
+labels: ["new word"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! 🎉 Tell us a little about which word would make the dictionary more useful.
+  - type: input
+    id: term
+    attributes:
+      label: What's the word?
+      description: The English term (and the local pronunciation too, if you know it).
+      placeholder: "e.g.: Tool call"
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where did you hear/read it?
+      description: Which tool, video, doc, or conversation you came across the word in — share a link if you have one.
+      placeholder: "e.g.: in a YouTube tutorial / in the Claude Code docs..."
+    validations:
+      required: false
+  - type: textarea
+    id: understanding
+    attributes:
+      label: What you understand in your own words
+      description: Write down your own understanding of the word — it's fine if it's off, that's where it starts.
+      placeholder: "I think it means..."
+    validations:
+      required: false

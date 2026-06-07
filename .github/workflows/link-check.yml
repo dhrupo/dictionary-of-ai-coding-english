@@ -1,0 +1,14 @@
+name: Link check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check all markdown links and anchors
+        run: python3 scripts/check-links.py
