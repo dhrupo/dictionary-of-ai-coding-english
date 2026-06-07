@@ -28,7 +28,7 @@ beliefs one by one — and the fear will fade, leaving only the curiosity. 🐠
 
 **❌ The belief:** All the AI coding words are in English, so if my English is weak I'll get stuck.
 
-**✅ The reality:** This book itself is proof — it explains everything in plain language, and here you are reading it. 🎉 The real terms are few in number; once you grasp the idea, the English word becomes familiar on its own — no memorizing required. And you don't need to be a native speaker to use them. Keep it handy 👉 [Cheat Sheet](dictionary/00-concept-map-and-cheatsheet.md) — the whole word list on one page.
+**✅ The reality:** The "English" in AI coding is just a small vocabulary, not literature — once you grasp the idea behind a term, the word sticks on its own, no memorizing required. 🎉 This book is written in deliberately plain language exactly so that nobody needs to be a native speaker. And if you'd rather learn in your own language entirely, that works too — this book has a whole [Bangla edition](https://github.com/dhrupo/dictionary-of-ai-coding-bangla) to prove it. Keep it handy 👉 [Cheat Sheet](dictionary/00-concept-map-and-cheatsheet.md) — the whole word list on one page.
 
 ---
 
