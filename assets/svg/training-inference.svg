@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 180" font-family="sans-serif">
+  <rect width="460" height="180" rx="12" fill="#0d1117"/>
+  <!-- left: training -->
+  <rect x="16" y="40" width="200" height="120" rx="10" fill="#21262d"/>
+  <text x="116" y="62" fill="#3fb950" font-size="14" text-anchor="middle">📚 Training</text>
+  <text x="116" y="86" fill="#e6edf3" font-size="12" text-anchor="middle">Studying for the exam</text>
+  <text x="116" y="108" fill="#8b949e" font-size="11" text-anchor="middle">Happens once</text>
+  <text x="116" y="126" fill="#8b949e" font-size="11" text-anchor="middle">Very expensive 💸</text>
+  <text x="116" y="146" fill="#8b949e" font-size="11" text-anchor="middle">Sets parameters</text>
+  <!-- right: inference -->
+  <rect x="244" y="40" width="200" height="120" rx="10" fill="#21262d"/>
+  <text x="344" y="62" fill="#f0883e" font-size="14" text-anchor="middle">✏️ Inference</text>
+  <text x="344" y="86" fill="#e6edf3" font-size="12" text-anchor="middle">Writing answers in the exam</text>
+  <text x="344" y="108" fill="#8b949e" font-size="11" text-anchor="middle">Happens every time</text>
+  <text x="344" y="126" fill="#8b949e" font-size="11" text-anchor="middle">Cost per token 💰</text>
+  <text x="344" y="146" fill="#8b949e" font-size="11" text-anchor="middle">Parameters fixed</text>
+  <text x="230" y="26" fill="#8b949e" font-size="13" text-anchor="middle">Study once · take the exam many times</text>
+</svg>
